@@ -1,3 +1,4 @@
+
 :root {
   --bg: #0f172a;
   --card: #1e293b;
@@ -100,7 +101,12 @@ button.photo img { position: absolute; inset: 0; }
 
 .grid { display: grid; gap: 20px; }
 .two { grid-template-columns: repeat(2, 1fr); }
-.three { grid-template-columns: repeat(3, 1fr); }
+.three {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
 
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
 .card p { margin-bottom: 10px; }
